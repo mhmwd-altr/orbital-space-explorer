@@ -4,6 +4,13 @@ An interactive cinematic 3D space exploration experience built with **Next.js Ap
 
 ---
 
+## Live Demo
+
+- **Live Demo (Vercel Production):** https://orbital-space-explorer-iota.vercel.app
+- **GitHub Repository:** https://github.com/mhmwd-altr/orbital-space-explorer
+
+---
+
 ## Screenshots
 
 ### Home — Full-Screen 3D Earth (Desktop & Mobile)
@@ -121,3 +128,9 @@ npm run typecheck
 npm run build
 npm start
 ```
+
+---
+
+## Author
+
+Built and published by [@mhmwd-altr](https://github.com/mhmwd-altr).
